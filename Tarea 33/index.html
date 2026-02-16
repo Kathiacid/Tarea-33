@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        
+        <aside class="tarjeta formulario-contenedor">
+            <h2>Agregar Activo Financiero</h2>
+            <form id="formulario-datos">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Ej: Bitcoin">
+                </div>
+                
+                <div class="grupo-input">
+                    <label for="simbolo">Símbolo</label>
+                    <input type="text" id="simbolo" placeholder="Ej: BTC">
+                </div>
+
+                <div class="grupo-input">
+                    <label for="precio">Precio Actual</label>
+                    <input type="number" step="0.01" id="precio" placeholder="Ej: 40765">
+                </div>
+
+                <button type="submit" class="boton-azul">Agregar Activo</button>
+                <p id="mensaje-error" class="mensaje-error oculto">Por favor complete todos los campos.</p>
+            </form>
+        </aside>
+
+        <main class="tarjeta lista-contenedor">
+            <h2>Listado de Activos</h2>
+            <div class="tabla-scroll">
+                <table class="tabla-usuarios">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Símbolo</th>
+                            <th>Precio</th> <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla">
+                        </tbody>
+                </table>
+                <div id="mensaje-vacio" class="mensaje-vacio">
+                    No hay registros disponibles.
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
